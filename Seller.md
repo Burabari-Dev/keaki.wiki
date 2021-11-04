@@ -8,7 +8,7 @@ The only limitation of what cannot be put up for sale are illegal items e.g. wea
 * Get notified when inventory item has been purchased
 * Monthly sales reports
 
-### Special Seller Features
+### Additional Seller Features
 * Ability to specify certain keywords not necessarily in current inventory and get notified anytime it is searched for by a buyer. This could help to inform sellers on items to include to expand their inventory and business.
 * Ability to chat with potential buyer including on 3rd party social media platforms to clarify product details.
 * Alerts for buyers very interested in inventory item. Very interested could mean buyer repeatedly coming back to look at an item.
