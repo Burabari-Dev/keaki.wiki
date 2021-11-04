@@ -3,7 +3,7 @@ For there to be a successful purchase, every link in the purchase process chain 
 In this context the purchase process chain refers to all activities that must be done to get the right product from the seller to the buyer.
 
 Links in the purchase process chain are as follows:
-* __Seller__ - An individual or business entity that puts up some product in their inventory to sell.
+* __Seller__ - An individual or business entity that puts up some product in their inventory for sale.
 * __Transporter__ - An individual or business entity that provides delivery services.
 * __Buyer__ - An individual or business entity that purchases (or wishes to purchase) a product.
 * __Marketer__ - An individual or business entity that puts up some product on behalf of other individuals or businesses.
