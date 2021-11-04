@@ -1,4 +1,7 @@
-As the saying goes, "The customer is king". The buyer in this case is the one that triggers the purchase process. Once the buyer clicks the _**Order Now**_ button, the processes that were pre-determined to get the product to the buyer in the most efficient manner would be set into motion.
+As the saying goes, 
+> The customer is always king. 
+
+The buyer in this case is the one that triggers the purchase process. Once the buyer clicks the _**Order Now**_ button, the processes that were pre-determined to get the product to the buyer in the most efficient manner, would be set into motion.
 
 ### Regular Buyer Features
 Just like other online stores, the buyer can:
